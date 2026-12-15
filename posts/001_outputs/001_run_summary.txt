@@ -1,0 +1,43 @@
+Boruta example: 001
+Train rows: 420  Test rows: 180 
+Importance adapter: Boruta::getImpRfZ (ranger)
+Seeds: data=20261215, split=20261216, Boruta=20261217, model=20261218
+Confirmed: x1, x2, x3, x4_proxy, noise_07 
+Tentative: none 
+Boruta performed 31 iterations in 8.962463 secs.
+ 5 attributes confirmed important: noise_07, x1, x2, x3, x4_proxy;
+ 9 attributes confirmed unimportant: noise_01, noise_02, noise_03,
+noise_04, noise_05 and 4 more;
+  feature   simulation_role  decision    meanImp   medianImp     minImp
+       x2     direct_signal Confirmed 40.3872031 43.57329884 31.4472567
+       x1     direct_signal Confirmed 38.2830656 39.37436074 30.7746603
+       x3     direct_signal Confirmed 32.2368946 34.64655092 25.6229471
+ x4_proxy  correlated_proxy Confirmed 20.8020929 20.70465843 18.7518701
+ noise_07 independent_noise Confirmed  3.1007870  2.84685060  1.7947440
+ noise_04 independent_noise  Rejected  0.5315776  0.51808402 -0.6217365
+ noise_10 independent_noise  Rejected  0.4810962  0.40535933 -1.1127441
+ noise_03 independent_noise  Rejected  0.1297476  0.33627922 -1.3806379
+ noise_06 independent_noise  Rejected -0.3267233 -0.07758226 -2.2104151
+ noise_09 independent_noise  Rejected -0.5363653 -0.21071554 -2.5264304
+ noise_02 independent_noise  Rejected -0.1589716 -0.22099404 -1.6086263
+ noise_01 independent_noise  Rejected -0.2024499 -0.23785264 -1.2786541
+ noise_08 independent_noise  Rejected -1.0412452 -0.66878847 -4.1820104
+ noise_05 independent_noise  Rejected -0.5149584 -0.80996827 -1.7143786
+     maxImp  normHits
+ 48.1493607 1.0000000
+ 43.5522462 1.0000000
+ 37.7198209 1.0000000
+ 22.1580809 1.0000000
+  4.7910473 0.8387097
+  1.5476749 0.0000000
+  3.2768886 0.1935484
+  1.0828208 0.0000000
+  1.0954268 0.0000000
+  1.2071450 0.0000000
+  1.0550993 0.0000000
+  1.4647858 0.0000000
+  0.8413757 0.0000000
+  1.7674716 0.0000000
+            model n_features     RMSE      MAE        R2
+     all_features         14 2.680368 1.957541 0.6776331
+ boruta_confirmed          5 2.126596 1.500630 0.7970769
